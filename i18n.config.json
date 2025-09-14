@@ -1,0 +1,5 @@
+{
+  "dir": "src/assets/i18n",
+  "masterLang": "en",
+  "langs": ["ru", "uk", "pl", "de", "fr"]
+}
